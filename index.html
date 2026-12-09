@@ -73,7 +73,7 @@ input[type=search]{width:100%;border:1px solid #d4dfdc;border-radius:8px;padding
 <script>
 const firebaseConfig={apiKey:"AIzaSyDl0UmlKUKWxHscS9dwIpy9-qY8X6_UN8A",authDomain:"bandodongbangsonghong.firebaseapp.com",databaseURL:"https://bandodongbangsonghong-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"bandodongbangsonghong",storageBucket:"bandodongbangsonghong.firebasestorage.app",messagingSenderId:"110123612719",appId:"1:110123612719:web:9177913cfd267eaaf664da",measurementId:"G-Y2PHZ03RR7"};
 // false = người truy cập chỉ xem; true = bật lại chức năng chỉnh sửa
-const EDIT_MODE = true;
+const EDIT_MODE = false;
 if (!EDIT_MODE) document.body.classList.add('read-only');
 firebase.initializeApp(firebaseConfig);const sharedRef=firebase.database().ref('vung1Map');let cloudReady=false,cloudDebounce=null;
 let customLegendItems=[];
@@ -112,34 +112,34 @@ panelToggle.addEventListener('click',()=>{
 const colors=['#e65359','#f28b27','#f1c83d','#59a052','#74b8b1','#4e7fae','#304d83','#ad79a2','#f48e9c','#9b7763','#8dcc80','#b9b2ae','#d6a5c5','#ffffff'];
 // Mỗi tỉnh cũ có một màu riêng; xã/phường mới vẫn theo địa giới sau sáp nhập 2025.
 const oldProvinceColors={
-  "Hà Tĩnh":"#e99b56",
-  "Nghệ An":"#58a89c",
-  "Thanh Hóa":"#83c9d7",
-  "Ninh Bình":"#b59bd5",
-  "Nam Định":"#e65359",
-  "Hà Nam":"#f2c66d",
-  "Thái Bình":"#8ab66f",
-  "Hưng Yên":"#6f91c7",
-  "Hải Dương":"#c77da8",
-  "Hải Phòng":"#9b806b",
-  "Quảng Ninh":"#4caaa5",
-  "Bắc Giang":"#d18d45",
-  "Bắc Ninh":"#7d9f4e",
-  "Hà Nội":"#8e7cc3",
-  "Vĩnh Phúc":"#d66f59",
-  "Phú Thọ":"#5b9bd5",
-  "Hòa Bình":"#a6a64c",
-  "Tuyên Quang":"#ce8cae",
-  "Hà Giang":"#4f7f76",
-  "Cao Bằng":"#b28b5c",
-  "Bắc Kạn":"#7e9eb2",
-  "Thái Nguyên":"#b66a6a",
-  "Lạng Sơn":"#8f83a8",
-  "Lào Cai":"#c0a24e",
-  "Yên Bái":"#6b9b8d",
-  "Lai Châu":"#ad7894",
-  "Điện Biên":"#7292a6",
-  "Sơn La":"#c18a6b"
+  "Hà Tĩnh":"#547BC9",
+  "Nghệ An":"#1DD71D",
+  "Thanh Hóa":"#E41111",
+  "Ninh Bình":"#E411E4",
+  "Nam Định":"#D3B973",
+  "Hà Nam":"#1DD4D7",
+  "Thái Bình":"#F57AA3",
+  "Hưng Yên":"#5457F2",
+  "Hải Dương":"#73D380",
+  "Hải Phòng":"#E48111",
+  "Quảng Ninh":"#D681EE",
+  "Bắc Giang":"#B1C92C",
+  "Bắc Ninh":"#BA503B",
+  "Hà Nội":"#E4119A",
+  "Vĩnh Phúc":"#92BBDD",
+  "Phú Thọ":"#E41157",
+  "Hòa Bình":"#DD9E92",
+  "Tuyên Quang":"#E4B611",
+  "Hà Giang":"#982EEF",
+  "Cao Bằng":"#E9935D",
+  "Bắc Kạn":"#963BBA",
+  "Thái Nguyên":"#7A7EF5",
+  "Lạng Sơn":"#43BA3B",
+  "Lào Cai":"#3BBA94",
+  "Yên Bái":"#DD92D0",
+  "Lai Châu":"#C954A6",
+  "Điện Biên":"#BA3B5B",
+  "Sơn La":"#11A5E4"
 };
 // Mã tỉnh cũ trước khi sáp nhập cấp tỉnh năm 2025.
 const oldProvinceCodeNames={
